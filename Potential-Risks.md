@@ -23,10 +23,9 @@ The Risk analysis that follows is based upon the analysis on the following page.
 *eMission Business Goals*
 | ID| Business Goals| 
 | :------------- |:-------------|
-| Bus-Usrs|  Increase Userbase and general engagement  | 
-| Bus-Rev | Generate revenue through various means  | 
-| Bus-Part|  Foster Parnerships w/ organizations |  
+| Bus-Usrs|  Increase & Expand User Engagement  |   
 | Bus-Educ| Promote education and awareness |
+| Bus-Perf|  Maintain App Performance |
 
 
 *eMission Business Risks*
@@ -35,7 +34,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 |Bus-R-1| Not enough people are interested in the app. | If very few people want to use the app, then the user base will not be diverse and large.|
 |Bus-R-2| We make no revenue from our app. | If we don't generate revenue, then we can't use that money for furthering carbon emission education.|
 |Bus-R-3| Competition limits partnerships. | Investors or other partnerships may choose another location for their advertisements.|
-|Bus-R-4| Low reputation. | As a start-up, we are not a well known company, so we have not previous loyalty.|
+
 
 *Ratings for eMission Business Risks*
 | ID| Business Risk| Likelihood | Impact | Severity|
@@ -43,7 +42,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 |Bus R-1| Not enough people are interested in the app. | M | H | H |
 |Bus R-2| We make no revenue from our app. | M | M | M |
 |Bus R-3| Competition limits partnerships. | H | M | L |
-|Bus R-4| Low reputation. | VH | H | M |
+
 
 *Technical Risk Severity*
 
@@ -79,17 +78,13 @@ The Risk analysis that follows is based upon the analysis on the following page.
 
 | Business Goal| Business Risk| ID | Technical Risk |
 | :------------- |:-------------|:-------------|:-------------|
-| Increase Userbase and general engagement | Not enough people are interested in the app | Tech R-1 | Limited experience using mobile app technologies. |
+| Increase & Expand User Engagement | *  | *  | *  |
 |  | Low reputation | Tech R-2 | Team is not experienced using location technologies. |
-|  |  | Tech R-3 | Emission calculations are inaccurate. |
-|  |  | Tech R-6 | Developers have limited time to work due to other classes. |
-| Generate Revenue | We make no revenue | Tech R-3 | Emission calculations are inaccurate. |
-|  | Not enough people are interested in the app.| Tech R-5 | Inadequate testing does not cover requirements. |
-|  | Low reputation | Tech R-7 | The application is at risk of an injection attack |
-| Foster Partnerships w/ organizations | Competition limitations. | Tech R-1 | Limited experience using mobile app technologies. | 
-|  | Low reputation | Tech R-4 | Any data we have is not properly secured or stored. |
-|  |  | Tech R-8 | Insufficient verification/authentication of users |
-| Promote Education and Awareness | Low reputation | Tech R-1 | Limited experience using mobile app technologies. |
-|  | Not enough people are interested in the app | Tech R-2 | Team is not experienced using location technologies. |
-|  |  | Tech R-3 | Emission calculations are inaccurate. |
-
+|  |  | * | * |
+|  |  | * | * |
+| Promote Education and Awareness | * | * | *  |
+|  | * | *  | *  |
+|  |  | * | *  |
+| Maintain App Performance | * | * | *  |
+|  | * | * | *  |
+|  | * | * | *  |
