@@ -1,17 +1,3 @@
-
-
-<details>
-
-<summary>
-
-[Here is a nicely formatted hyperlink!](https://www.youtube.com/watch?time_continue=1&v=eBGIQ7ZuuiU&feature=emb_title)
-
-</summary>
-
-And it rolls well!
-
-</details>
-
 # Welcome to the eMission wiki!
 
 ## What is eMission?
@@ -28,9 +14,9 @@ These documents can be viewed on our wiki, which is made up of 10 sections:
 
 </summary>
 
-* &nbsp;&nbsp;&nbsp; [User Descriptions]
-* &nbsp;&nbsp;&nbsp; [User Stories]
-* &nbsp;&nbsp;&nbsp; [User Case Diagram]
+* &nbsp; [User Descriptions]
+* &nbsp; [User Stories]
+* &nbsp; [User Case Diagram]
 
 </details>
 
@@ -66,14 +52,41 @@ These documents can be viewed on our wiki, which is made up of 10 sections:
 </details>
 
 
-- [Technology Plan](https://github.com/Developer-DUCS/eMission/wiki/Technology-Plan)
-- [Effort Estimate](https://github.com/Developer-DUCS/eMission/wiki/Effort-Estimate)
-    - [Nominal Effort Calculation]
-    - [Effort Estimate]
-- [Initial Architecture](https://github.com/Developer-DUCS/eMission/wiki/Initial-Architecture)
-- [Project Goals](https://github.com/Developer-DUCS/eMission/wiki/Project-Goals)
-- [Team Charter](https://github.com/Developer-DUCS/eMission/wiki/Team-Charter)
-- [Sprint 1]
-    - [Sprint Inception]
-    - [Sprint Elaboration]
-    - [Sprint Construction]
+[Technology Plan](https://github.com/Developer-DUCS/eMission/wiki/Technology-Plan)
+
+<details>
+
+<summary>
+
+[Effort Estimate](https://github.com/Developer-DUCS/eMission/wiki/Effort-Estimate)
+
+</summary>
+
+* &nbsp; [Nominal Effort Calculation]
+* &nbsp; [Effort Estimate]
+
+</details>
+
+
+[Initial Architecture](https://github.com/Developer-DUCS/eMission/wiki/Initial-Architecture)
+
+<details>
+
+<summary>
+
+[Project Goals](https://github.com/Developer-DUCS/eMission/wiki/Project-Goals)
+
+</summary>
+
+* &nbsp; Teamwork
+* &nbsp; Secure Software Awareness
+* &nbsp; Utilize SCRUM
+* &nbsp; Research Analysis
+* &nbsp; Software Design
+
+</details>
+
+
+
+[Team Charter](https://github.com/Developer-DUCS/eMission/wiki/Team-Charter)
+
