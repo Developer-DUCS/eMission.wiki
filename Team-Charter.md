@@ -1,8 +1,8 @@
 # eCoder's Team Charter 
 
-# Team Setup 
+## Team Setup 
 
-## Values  
+### Values  
 
 * Communication 
     - We value feedback and communication between team members.  
