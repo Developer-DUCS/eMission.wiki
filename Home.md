@@ -1,0 +1,27 @@
+# Welcome to the eMission wiki!
+
+## What is eMission?
+
+eMission is a mobile application designed to help people track their personal impact on the environment.
+
+These documents can be viewed on our wiki, which is made up of 10 sections:
+- [Home]
+    - [User Descriptions]
+    - [User Stories]
+    - [User Case Diagram]
+- [Business Goals]
+- [Potential Risks]
+    - [What is Risk?]
+    - [Potential Threats]
+    - [Risk Analysis]
+- [Technology Plan]
+- [Effort Estimate]
+    - [Nominal Effort Calculation]
+    - [Effort Estimate]
+- [Initial Architecture]
+- [Project Goals]
+- [Team Charter]
+- [Sprint 1]
+    - [Sprint Inception]
+    - [Sprint Elaboration]
+    - [Sprint Construction]
