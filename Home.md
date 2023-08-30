@@ -17,7 +17,7 @@ These documents can be viewed on our wiki, which is made up of 10 sections:
     - [Risk Analysis](https://github.com/Developer-DUCS/eMission/wiki/User-Information#risk-analysis)
 - [Technology Plan](https://github.com/Developer-DUCS/eMission/wiki/Technology-Plan)
 - [Effort Estimate](https://github.com/Developer-DUCS/eMission/wiki/Effort-Estimate)
-    - [Nominal Effort Calculation]https://github.com/Developer-DUCS/eMission/wiki/User-Information#nominal-effort-calculation)
+    - [Nominal Effort Calculation](https://github.com/Developer-DUCS/eMission/wiki/User-Information#nominal-effort-calculation)
     - [Effort Estimate](https://github.com/Developer-DUCS/eMission/wiki/User-Information#effort-estimate)
 - [Initial Architecture](https://github.com/Developer-DUCS/eMission/wiki/Initial-Architecture)
 - [Project Goals](https://github.com/Developer-DUCS/eMission/wiki/Project-Goals)
