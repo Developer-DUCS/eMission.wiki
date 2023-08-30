@@ -7,10 +7,10 @@ eMission is a mobile application designed to help people track their personal im
 These documents can be viewed on our wiki, which is made up of 10 sections:
 - [Home](https://github.com/Developer-DUCS/eMission/wiki)
 - [User Information](https://github.com/Developer-DUCS/eMission/wiki/User-Information)
-    - [User Descriptions](https://github.com/Developer-DUCS/eMission/wiki/Business-Goals)
+    - [User Descriptions]
     - [User Stories]
     - [User Case Diagram]
-- [Business Goals]
+- [Business Goals](https://github.com/Developer-DUCS/eMission/wiki/Business-Goals)
 - [Potential Risks]
     - [What is Risk?]
     - [Potential Threats]
