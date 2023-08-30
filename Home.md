@@ -6,7 +6,7 @@ eMission is a mobile application designed to help people track their personal im
 
 These documents can be viewed on our wiki, which is made up of 10 sections:
 - [Home](https://github.com/Developer-DUCS/eMission/wiki)
-- [User Information]
+- [User Information](https://github.com/Developer-DUCS/eMission/wiki/User-Information)
     - [User Descriptions]
     - [User Stories]
     - [User Case Diagram]
