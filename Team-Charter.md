@@ -86,14 +86,17 @@ A sprint will be finished once all the sprint’s goals are completed in working
 
 Scrum Master
 * Jali Purcell - jpurcell@drury.edu
+
 Product Owner
 * Chris Warren - cwarren004@drury.edu
+
 Development Team
 * Austin Skidmore - askidmore@drury.edu
 * Chris Warren - cwarren004@drury.edu
 * Jacob Hutchinson - jhutchinson@drury.edu
 * Jali Purcell - jpurcell@drury.edu
 * Jace Reinke - jreinke@drury.edu
+
 Other Stakeholders
 * Professor: Chris Branton - cbranton@drury.edu
 
