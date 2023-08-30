@@ -20,7 +20,7 @@ These documents can be viewed on our wiki, which is made up of 10 sections:
     - [Nominal Effort Calculation]
     - [Effort Estimate]
 - [Initial Architecture](https://github.com/Developer-DUCS/eMission/wiki/Initial-Architecture)
-- [Project Goals]
+- [Project Goals](https://github.com/Developer-DUCS/eMission/wiki/Project-Goals)
 - [Team Charter]
 - [Sprint 1]
     - [Sprint Inception]
