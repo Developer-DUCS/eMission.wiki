@@ -15,7 +15,7 @@ These documents can be viewed on our wiki, which is made up of 10 sections:
     - [What is Risk?]
     - [Potential Threats]
     - [Risk Analysis]
-- [Technology Plan]
+- [Technology Plan](https://github.com/Developer-DUCS/eMission/wiki/Technology-Plan)
 - [Effort Estimate]
     - [Nominal Effort Calculation]
     - [Effort Estimate]
