@@ -3,9 +3,6 @@
 ## Increase & Expand User Engagement
 - We want to give a prototype of the app to real users to test and use. Inviting groups of people on campus to make their own personal challenge group. Our target demographic is the younger generations of Generation Z, and Millenials. However, we will keep the main features of the app are easy to use, with the more advanced features like joining a challenge group stored in the menus as an feature.
 
-## Generate Revenue 
-- eMission will also be designed to generate revenue through various means, such as charging for premium features, selling advertising space, or promoting eco-friendly products and services.
-
 ## Foster Partnerships
 - The app could be designed to foster partnerships with other companies and organizations that share a commitment to sustainability and eco-friendliness. For example, the app could partner with car manufacturers, public transportation providers, or even local governments to offer incentives for eco-friendly behavior. This could also work by collecting user data for advertisers and partnerships.
 
