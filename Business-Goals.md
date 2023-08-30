@@ -16,3 +16,4 @@ The app could be designed to foster partnerships with other companies and organi
 - Users will learn about their personal carbon footprint as well as how it compares to larger carbon footprint creators. By participating in challenge groups, or viewing the leaderboards, they can see how their scores compare. 
 
 ## Maintain App Performance
+- Make users aware of any updates necessary, but try to keep these at a minimum.
