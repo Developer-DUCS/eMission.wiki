@@ -13,7 +13,7 @@ These documents can be viewed on our wiki, which is made up of 10 sections:
 - [Business Goals](https://github.com/Developer-DUCS/eMission/wiki/Business-Goals)
 - [Potential Risks]
     - [What is Risk?]
-    - [Potential Threats]
+    - [Potential Threats](https://github.com/Developer-DUCS/eMission/wiki/Potential-Risks)
     - [Risk Analysis]
 - [Technology Plan]
 - [Effort Estimate]
