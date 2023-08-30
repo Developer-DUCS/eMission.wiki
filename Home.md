@@ -10,6 +10,8 @@ These documents can be viewed on our wiki, which is made up of 10 sections:
     - [User Descriptions]
     - [User Stories]
     - [User Case Diagram]
+
+    
 - [Business Goals](https://github.com/Developer-DUCS/eMission/wiki/Business-Goals)
 - [Potential Risks](https://github.com/Developer-DUCS/eMission/wiki/Potential-Risks)
     - [What is Risk?]
