@@ -19,3 +19,7 @@
 | **_Web Server Scripting_** |  | 
 | SQL | Moderate |
 | MongoDB | Moderate |
+
+---
+
+## Resources
