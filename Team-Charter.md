@@ -4,79 +4,80 @@
 
 ## Values  
 
-### Communication 
-- We value feedback and communication between team members.  
+* Communication 
+    - We value feedback and communication between team members.  
 
-### Dedication 
-- Commitment and passion for our project are traits we strive to have.  
+* Dedication 
+    - Commitment and passion for our project are traits we strive to have.  
 
-### Creativity 
-- Leverage the diverse perspectives and expertise of team members to generate new and innovative ideas and solutions collaboratively.  
+* Creativity 
+    - Leverage the diverse perspectives and expertise of team members to generate new and innovative ideas and solutions collaboratively.  
 
-### Accountability 
-- We will be accountable for our portion of the work, and make sure all team members complete the sprint’s tasks. 
+* Accountability 
+    - We will be accountable for our portion of the work, and make sure all team members complete the sprint’s tasks. 
 
 ## Communication 
 
-Written communication as well as online meetings will go through Discord, and we will use our Drury emails along with Discord to share files. We will upload our code onto our GitHub repository, so it is accessible to all team members. We will also meet every Monday, Wednesday, and Friday during class to discuss our project. 
+&nbsp; Written communication as well as online meetings will go through Discord, and we will use our Drury emails along with Discord to share files. We will upload our code onto our GitHub repository, so it is accessible to all team members. We will also meet every Monday, Wednesday, and Friday during class to discuss our project. 
 
-## Standup 
+## Team Standup 
 
-When will the team hold standup? 
+* Standups will be held on weekday evenings of our choosing and during class time (if applicable). 
 
-Standups will be held on weekday evenings of our choosing and during class time (if applicable). 
+* Everyone will answer three questions:
 
-What questions will the team answer? 
+    1. What did I accomplish previously?
+    2. What do I plan to accomplish now?
+    3. What obstacles are keeping me from my goals?
 
-What did I accomplish previously? 
 
-What do I plan to accomplish now? 
 
-What obstacles are keeping me from my goals? 
+## Team Rules 
 
-## Rules 
+* Stay focused during designated working time, taking minimal breaks. 
 
-Stay focused during designated working time, taking minimal breaks. 
+* Ensure team members are aware of major changes to the project. 
 
-Ensure team members are aware of major changes to the project. 
+* Be as punctual as possible and communicate with team members if something conflicts with the meeting time.
 
-Be as punctual as possible and communicate with team members if something conflicts with the meeting time. 
+* Log any important meeting info for future reference.
 
-Be a kind yet discerning team member, helping those in need while also providing constructive feedback. 
+* Be a kind yet discerning team member, helping those in need while also providing constructive feedback. 
 
-Follow existing expectations that exist for Drury students. 
+* Follow existing expectations that exist for Drury students. 
 
 # Objectives 
 
 ## Project Objectives 
 
-Create user stories to guide our design. 
+* Create user stories to guide our design. 
 
-Research and plan our app. 
+* Research and plan our app. 
 
-Complete several sprints to develop our design. 
+* Complete several sprints to develop our design. 
 
 ## Academic Objectives 
 
-Learn the basics of SCRUM and its applications. 
+* Learn the basics of SCRUM and its applications. 
 
-Gain experience working with SCRUM in a professional manner. 
+* Gain experience working with SCRUM in a professional manner. 
 
-Practice working with a customer and turning their requirements into a finalized project. 
+* Practice working with a customer and turning their requirements into a finalized project. 
 
-Understand the intricacies of the Pedal Model and the lifecycle of software projects.  
+* Understand the intricacies of the Pedal Model and the lifecycle of software projects.  
 
 # Project Description 
 
-The eMission’s project will consist of detailed analysis, and research and design for the carbon footprint application. The goal for this project is to create a place where users can calculate and keep track of their carbon footprint and impact on climate change, allowing them to actively participate in climate action and the problems associated with it. The rationale behind this project is that if individuals are more conscientious about their impact on the earth, the sustainability goal of climate action can also be encouraged.  
+&nbsp; The eMission’s project will consist of detailed analysis, and research and design for the carbon footprint application. The goal for this project is to create a place where users can calculate and keep track of their carbon footprint and impact on climate change, allowing them to actively participate in climate action and the problems associated with it. The rationale behind this project is that if individuals are more conscientious about their impact on the earth, the sustainability goal of climate action can also be encouraged.  
 
 # Project Requirements 
 
-Our mobile app will make the public more aware of their carbon footprint. We want to appeal to a variety of users, so we want to make it usable for multiple types of users. To do this, we will provide a manual mileage calculator where the miles are recorded before and after a drive (or a day of driving). For users who want to record their mileage quickly and accurately, we will provide a button that can be turned on and off. A second requirement is to implement a challenge system. This system will provide the user with additional requirements or tasks with the benefit of unique rewards, benefits, or additional points on their weekly score. A leaderboard system will be implemented for groups. Groups of people can compete weekly or monthly to get the best score. Winning will provide some type of benefit, such as a unique title or reward. Another requirement is to implement a ranking system. This will be used to allow users to show off, and provide some sort of reward for using the app. 
+&nbsp; Our mobile app will make the public more aware of their carbon footprint. We want to appeal to a variety of users, so we want to make it usable for multiple types of users. To do this, we will provide a manual mileage calculator where the miles are recorded before and after a drive (or a day of driving). For users who want to record their mileage quickly and accurately, we will provide a button that can be turned on and off. For more specific technical requirements to accomplish this goal, we will need to design a mobile user interface and identify an API to use to calculate these numbers.
+This will be our primary focus for our project and when we complete this we can move on to our other requirements to expand the app. Such as, another requirement is to implement a challenge system. This system will provide the user with additional requirements or tasks with the benefit of unique rewards, benefits, or additional points on their weekly score. A leaderboard system will be implemented for groups. Groups of people can compete weekly or monthly to get the best score. Winning will provide some type of benefit, such as a unique title or increase in rank. 
 
 # Risks 
 
-A risk we could run into is accidentally spreading false calculations to our users. We will do proper research to give an accurate number for our users’ carbon footprints. If we do not safely store user data, then we could have a risk of a data breach. This includes user credentials and their carbon footprint data. Also, we need to safely authenticate our users, so that a user does not hack into another user’s account. After deployment, there is a risk of defects. 
+&nbsp; A risk we could run into is using an unreliable API to make our calculations. We will do proper research to give an accurate number for our users’ carbon footprints. We will make our decision based on analysis of cost to use and value of the product. Another risk is data security. Since our app uses GPS data, along with user credentials, data should be stored as securely as possible. By following the best authentication practices, we can manage data security at the login level as well. After deployment, there is a risk of defects. Depending on the uniqueness of how our users choose to use the app, some problems could arise that we didn’t see in the testing process.
 
 # Definition of the term “done.” 
 
@@ -99,7 +100,6 @@ Development Team
 
 Other Stakeholders
 * Professor: Chris Branton - cbranton@drury.edu
-
 
 
 # References  
