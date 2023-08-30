@@ -32,16 +32,16 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | ID| Business Risk| Description |
 | :------------- |:-------------|:-------------|
 |Bus-R-1| Not enough people are interested in the app. | If very few people want to use the app, then the user base will not be diverse and large.|
-|Bus-R-2| We make no revenue from our app. | If we don't generate revenue, then we can't use that money for furthering carbon emission education.|
-|Bus-R-3| Competition limits partnerships. | Investors or other partnerships may choose another location for their advertisements.|
+|Bus-R-2| Inaccurate information| Misinformation can lead to confusion for the user and misrepresent our project mission |
+|Bus-R-3| Low User Retention | Users become uninterested in the app therefore cannot reliable provide feedback  |
 
 
 *Ratings for eMission Business Risks*
 | ID| Business Risk| Likelihood | Impact | Severity|
 | :------------- |:-------------|:-------------|:-------------|:-------------|
 |Bus R-1| Not enough people are interested in the app. | M | H | H |
-|Bus R-2| We make no revenue from our app. | M | M | M |
-|Bus R-3| Competition limits partnerships. | H | M | L |
+|Bus R-2| Inaccurate information | M | H | H |
+|Bus R-3| Low User Retention | M | H | H |
 
 
 *Technical Risk Severity*
