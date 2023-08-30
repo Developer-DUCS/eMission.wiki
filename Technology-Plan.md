@@ -6,7 +6,7 @@
 | Technology | Experience Rating | 
 |:-----------|:--------:|
 | **_Mobile App Technologies_**| |
-| React Native | Tutorial |
+| React Native | Minor Experience |
 | Android Studio | None |
 | Flutter | None |
 | Iconic Framework | None |
