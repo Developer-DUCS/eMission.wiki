@@ -7,9 +7,7 @@
 |:-----------|:--------:|
 | **_Mobile App Technologies_**| |
 | React Native | Minor |
-| Android Studio | None |
 | Flutter | None |
-| Iconic Framework | None |
 |**_Location Technologies_**| | 
 | Google Maps | None |
 | Apple Maps | None |
