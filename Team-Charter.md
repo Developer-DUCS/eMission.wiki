@@ -16,11 +16,11 @@
 * Accountability 
     - We will be accountable for our portion of the work, and make sure all team members complete the sprint’s tasks. 
 
-## Team Communication 
+### Team Communication 
 
 &nbsp; Written communication as well as online meetings will go through Discord, and we will use our Drury emails along with Discord to share files. We will upload our code onto our GitHub repository, so it is accessible to all team members. We will also meet every Monday, Wednesday, and Friday during class to discuss our project. 
 
-## Team Standup 
+### Team Standup 
 
 * Standups will be held on weekday evenings of our choosing and during class time (if applicable). 
 
@@ -32,7 +32,7 @@
 
 
 
-## Team Rules 
+### Team Rules 
 
 * Stay focused during designated working time, taking minimal breaks. 
 
