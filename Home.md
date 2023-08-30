@@ -5,13 +5,34 @@
 eMission is a mobile application designed to help people track their personal impact on the environment.
 
 These documents can be viewed on our wiki, which is made up of 10 sections:
-- [Home](https://github.com/Developer-DUCS/eMission/wiki)
-- [User Information](https://github.com/Developer-DUCS/eMission/wiki/User-Information)
+### [Home](https://github.com/Developer-DUCS/eMission/wiki)
+<details>
+<summary>
+
+[User Information](https://github.com/Developer-DUCS/eMission/wiki/User-Information)
+
+</summary>
+
     - [User Descriptions]
     - [User Stories]
     - [User Case Diagram]
 
-    
+</details>
+
+
+
+<details>
+<summary>
+
+[User Information](https://github.com/Developer-DUCS/eMission/wiki/User-Information)
+
+</summary>
+
+    - [User Descriptions]
+    - [User Stories]
+    - [User Case Diagram]
+
+</details> 
 - [Business Goals](https://github.com/Developer-DUCS/eMission/wiki/Business-Goals)
 - [Potential Risks](https://github.com/Developer-DUCS/eMission/wiki/Potential-Risks)
     - [What is Risk?]
