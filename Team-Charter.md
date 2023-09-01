@@ -20,6 +20,10 @@
 
 &nbsp; Written communication as well as online meetings will go through Discord, and we will use our Drury emails along with Discord to share files. We will upload our code onto our GitHub repository, so it is accessible to all team members. We will also meet every Monday, Wednesday, and Friday during class to discuss our project. 
 
+### Team Version Control
+
+We will make new branches for each Sprint, and then each person will make a new sub-branch. If somewhere in the process we are working on code and an individual makes enough progress to push to the Sprint's 'main' branch, then once the group approves the merge they can commit directly to the Sprint branch. That way, the team won't have to copy significant portions of code line-by-line. When we're ready to call Sprint 1 'done', then the Sprint branch will be merged to the main branch, and the new Sprint branch will be created from main.
+
 ### Team Standup 
 
 * Standups will be held on weekday evenings of our choosing and during class time (if applicable). 
