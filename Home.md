@@ -22,7 +22,3 @@ These documents can be viewed on our wiki, which is made up of 10 sections:
 - [Initial Architecture](https://github.com/Developer-DUCS/eMission/wiki/Initial-Architecture)
 - [Project Goals](https://github.com/Developer-DUCS/eMission/wiki/Project-Goals)
 - [Team Charter](https://github.com/Developer-DUCS/eMission/wiki/Team-Charter)
-- [Sprint 1]
-    - [Sprint Inception]
-    - [Sprint Elaboration]
-    - [Sprint Construction]
