@@ -1,3 +1,14 @@
+- [ ] Mercury
+- [x] Venus
+- [x] Earth (Orbit/Moon)
+- [x] Mars
+- [ ] Jupiter
+- [ ] Saturn
+- [ ] Uranus
+- [ ] Neptune
+- [ ] Comet Haley
+
+
 <details><summary>Does not work</summary>
 [hi](https://hello.ca)
 </details>
