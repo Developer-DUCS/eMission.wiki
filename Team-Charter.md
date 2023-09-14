@@ -22,8 +22,14 @@
 
 ### Team Version Control
 
-We will make new branches for each Sprint, and then each person will make a new sub-branch. If somewhere in the process we are working on code and an individual makes enough progress to push to the Sprint's 'main' branch, then once the group approves the merge they can commit directly to the Sprint branch. That way, the team won't have to copy significant portions of code line-by-line. When we're ready to call Sprint 1 'done', then the Sprint branch will be merged to the main branch, and the new Sprint branch will be created from main.
+We will make new branches for each Task in the project board. These task branches will be a created off the 'development' branch in the repository. If the developer believes he/she has completed the task, they will push their changes to their branch and submit a pull request. Pull requests will be reviewed by another member of the team before they are accepted and merged to the 'development' branch. At the end of the project the accumulated codebase will be reviewed and merged at once with the 'main' branch. 
 
+**_Branch Naming Conventions_**
+- branches made for program enhancements or tasks will be named as such:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;```'task-button-page'```
+
+ 
 ### Team Standup 
 
 * Standups will be held on weekday evenings of our choosing and during class time (if applicable). 
