@@ -26,8 +26,9 @@ We will make new branches for each Task in the project board. These task branche
 
 **_Branch Naming Conventions_**
 - branches made for program enhancements or tasks will be named as such:
+   * ```<task-enhancement-name>```
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;```'task-button-page'```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Example: ```'task-button-page'```
 
  
 ### Team Standup 
