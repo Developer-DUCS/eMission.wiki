@@ -6,5 +6,27 @@
 
 ## Challenges Page
 
+**Layout Description**
+
+* The Challenge Pages are responsible for showcasing the current challenges the user is engaged with. These challenges are organized by their duration, point values, and a description of the challenge details. Each will include a checkbox that can be marked to signify a complete challenge. Much like several of the other pages in the application, there is a FAB (floating action button) that will take the user to the _Drive Button Page_. 
+
+**Linked Connections**
+
+* Hamburgur Menu
+  * Opens a right window-pane that includes several options for the user. (located in the top navigation bar)
+* Some kind of Button
+  * This button will take the user to a similar Challenges Page that specifically lists completed/past challenges. 
+  * When challenges are checked as completed, they stay on the main challenge page until it is closed/opened again. 
+* Drive Button FAB
+  * takes the user to the _Drive Button Page_ where the user can start a drive. 
+
+**Page Prototype**
+- Current Challenges Page
+![current_challenge_page](https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693)
+
+
+- Past Challenges Page
+![past_challenge_page](https://github.com/Developer-DUCS/eMission/assets/78006078/02eaccec-7681-45c0-b649-28c6c3f34cd9)
+
 ## Settings Page
 
