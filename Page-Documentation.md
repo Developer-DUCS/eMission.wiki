@@ -31,10 +31,6 @@
 |:------------------:|:------------------------:|
 |<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/02eaccec-7681-45c0-b649-28c6c3f34cd9" alt="past_challenges_page" width="200" height="400"/>|
 
-**Implemented Pages**
-|_Current Challenges Page_| _Past Challenges Page_ |
-|:------------------:|:------------------------:|
-|||
 
 ## Settings Page
 
