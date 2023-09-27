@@ -29,6 +29,7 @@
 * [dart documentation](https://dart.dev/guides)
 * [android studio documentation](https://developer.android.com/docs)
 * [git documentation](https://git-scm.com/doc)
+* [nodejs documentation](https://docs.npmjs.com/)
 
 **_installation video links_**
 * installing flutter for macOS - [click me](https://www.youtube.com/watch?v=fzAg7lOWqVE)
