@@ -24,8 +24,16 @@
 
 ## Resources
 
-### Flutter
-* YouTube Links Here
+**_documentation links_**
+* [flutter documentation](https://docs.flutter.dev/)
+* [dart documentation](https://dart.dev/guides)
+* [android studio documentation](https://developer.android.com/docs)
+* [git documentation](https://git-scm.com/doc)
+
+**_installation video links_**
+* installing flutter for macOS - [click me](https://www.youtube.com/watch?v=fzAg7lOWqVE)
+
+* installing flutter for windows - [click me](https://www.youtube.com/watch?v=1ukSR1GRtMU&list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ&index=2)
 
 ### Distribution
 * Links for application distribution here
