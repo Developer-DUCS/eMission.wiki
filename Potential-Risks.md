@@ -66,7 +66,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | Tech: R-1| Limited experience using mobile app technologies |Schedule time to work through online tutorials of technologies. (Android Studio, Flutter, Ionic Framework) |
 |Tech: R-2    | Team is not experienced using Location tracking technologies.  | Schedule time to work through online tutorials of online technologies. |
 | Tech: R-3 | Emission calculations are inaccurate. | Deliberate calculation and testing phases.  |
-| Tech: R-4 | Any data we have is properly secured and stored. | Make use of Web Server and scripting tools that efficiently store product data. |
+| Tech: R-4 | Any data we have is not properly secured and stored. | Make use of Web Server and scripting tools that efficiently store product data. |
 | Tech: R-5 | Inadequate testing does not cover requirements. | Detailed Walkthroughs and planning  |
 | Tech: R-6 | Developers have limited time to work due to other classes. | Schedule time during the week for team to work on project free from distractions. |
 | Tech: R-7 | The application is at risk of an injection attack. | Follow the [OWASP](https://owasp.org/www-project-top-ten/) guidlines for preventing injection attacks and the testing protocol. |
@@ -80,11 +80,11 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | :------------- |:-------------|:-------------|:-------------|
 | Increase & Expand User Engagement | *  | *  | *  |
 |  | Low reputation | Tech R-2 | Team is not experienced using location technologies. |
-|  |  | * | * |
-|  |  | * | * |
+|  | Puts users at risks | Tech R-4 | Any data we have is not properly secured and stored. |
+|  | Threatens user engagement | Tech R-5 | Inadequate testing does not cover requirements. |
+|  | Breaks user experience | Tech R-8  | Insufficient verification/authentication of users |
 | Promote Education and Awareness | * | * | *  |
-|  | * | *  | *  |
-|  |  | * | *  |
+|  | Damage Reputation w/ Misinformation | Tech R-3 | Emission calculations are inaccurate.  ||
 | Maintain App Performance | * | * | *  |
-|  | * | * | *  |
-|  | * | * | *  |
+|  | Threatens app performance & workflow | Tech R-6 | Developers have limited time to work due to other classes.  |
+|  | Halts app performance  | Tech R-7 | The application is at risk of an injection attack.  |
