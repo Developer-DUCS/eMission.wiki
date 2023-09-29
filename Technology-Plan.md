@@ -6,7 +6,7 @@
 | Technology | Experience Rating | 
 |:-----------|:--------:|
 | **_Mobile App Technologies_**| |
-| React Native | Minor |
+| React Native | Small Scale |
 | Flutter | None |
 |**_Location Technologies_**| | 
 | Google Maps | None |
@@ -14,9 +14,11 @@
 | MapBox | None |
 |**_Application and Web Development_** || 
 | HTML | Extensive |
+|  Dart  | Small Scale | 
 | Javascript | Extensive |
 | JQuery Mobile | Moderate |
 | **_Web Server Scripting_** |  | 
+| NodeJS |  Moderate |
 | SQL | Moderate |
 | MongoDB | Moderate |
 
