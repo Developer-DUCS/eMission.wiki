@@ -111,7 +111,7 @@ Development Team
 
 Other Stakeholders
 * Professor: Chris Branton - cbranton@drury.edu
-* Drury Environmental Organizations 
+* Drury Environmental Organizations (ThinkGreen)
 
 ## References  
 
