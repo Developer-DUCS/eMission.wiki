@@ -74,7 +74,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 
 
 
-*Relationship of Technical Risk and Business Goals*
+*Relationship Between Technical Risk and Business Goals*
 
 | Business Goal| Business Risk| ID | Technical Risk |
 | :------------- |:-------------|:-------------|:-------------|
