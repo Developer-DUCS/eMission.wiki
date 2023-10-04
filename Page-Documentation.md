@@ -56,7 +56,8 @@
 **Figma Prototype**
 |_Carbon Report Page_| 
 |:------------------:|
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/06bfb68a-d07f-4216-a862-44c99ee30e64" alt="carbon_report_page" width="200" height="400"/>|
+
 
 
 ## Leaderboard Page
