@@ -1,10 +1,10 @@
 ## Splash Screen & Login
 **Layout Description**
-* The home page consists of 4 primary sections. First is the Header, which holds the Hamburger Menu for page navigation. Next is the Profile Section. This will contain a profile picture, as well as rank status. The profile picture will function as a button to the profile / setting page, and the rank will lead to the leaderboard or challenge page. Then we have the progress section. this will contain a graphic with a visual showing current progress to the next rank. This section will also have a small round button that will open the option to select the form of emission input (manual or GPS, future options of electric, flight and package tracking. Finally, we have the bottom Navigation Bar. This has 3 buttons that lead to the Settings Page, the Home Page, and the Leaderboards Page.
+* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
 
 **Linked Connections**
-* The Home Page will have the profile button to lead to a profile area, and the rank will lead to either the leaderboards or challenges page. The small round widget will link to the drive input page (or pages for additional inputs pending addition.
-## Home Page
+* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+
 
 **Layout Description**
 * The home page consists of 4 primary sections. First is the Header, which holds the Hamburger Menu for page navigation. Next is the Profile Section. This will contain a profile picture, as well as rank status. The profile picture will function as a button to the profile / setting page, and the rank will lead to the leaderboard or challenge page. Then we have the progress section. this will contain a graphic with a visual showing current progress to the next rank. This section will also have a small round button that will open the option to select the form of emission input (manual or GPS, future options of electric, flight and package tracking. Finally, we have the bottom Navigation Bar. This has 3 buttons that lead to the Settings Page, the Home Page, and the Leaderboards Page.
@@ -12,16 +12,17 @@
 **Linked Connections**
 * The Home Page will have the profile button to lead to a profile area, and the rank will lead to either the leaderboards or challenges page. The small round widget will link to the drive input page (or pages for additional inputs pending addition.
 
-## Drive Button Page
 
+
+## Drive Button Page
 **Layout Description**
 * The Drive Button page is the feature of the app in which the user can start and stop a drive to automatically track their drive. A large button is utilized so that the user can easily hit the button and be less distracted during their drive. The goal is for the page to continue running in the background, or if they keep the app open, and that the drive stops when they hit stop. In the initial UI design, there is a timer to track how long the drive has been. However as we develop this page we may remove this feature and rely on GPS data instead, so we can accurately track how many miles they have driven. 
 
 **Linked Connections**
 * There is bottom app bar that leads to home, leaderboards, and settings, as well as a header with a hamburger menu that links to other pages stored in the menu.
 
-## Challenges Page
 
+## Challenges Page
 **Layout Description**
 
 * The Challenge Pages are responsible for showcasing the current challenges the user is engaged with. These challenges are organized by their duration, point values, and a description of the challenge details. Each will include a checkbox that can be marked to signify a complete challenge. Much like several of the other pages in the application, there is a FAB (floating action button) that will take the user to the _Drive Button Page_. 
@@ -44,6 +45,7 @@
 
 ## Settings Page
 **Layout Description**
+
 * "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
 
 **Linked Connections**
