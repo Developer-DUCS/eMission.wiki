@@ -40,3 +40,26 @@
 
 ## Settings Page
 
+
+
+## Carbon Report Page
+
+**Layout Description**
+
+* lorem ipsum
+
+**Linked Connections**
+
+* lorem ipsum
+
+
+**Figma Prototype**
+|_Carbon Report Page_| 
+|:------------------:|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|
+
+
+## Leaderboard Page
+
+
+## Manual Drive Input Page
