@@ -26,7 +26,7 @@
 
 * Hamburger Menu
   * Opens a right window-pane that includes several options for the user. (located in the top navigation bar)
-* Some kind of Button
+* Segmented Button
   * This button will take the user to a similar Challenges Page that specifically lists completed/past challenges. 
   * When challenges are checked as completed, they stay on the main challenge page until it is closed/opened again. 
 * Drive Button FAB
@@ -46,11 +46,14 @@
 
 **Layout Description**
 
-* lorem ipsum
+* The Carbon Report page is responsible for displaying the user's drive information (miles, etc) and the carbon calculation after the drive is over. The page will be opened once the drive button is closed. It will need information from API calls to make calculations. The page structure consists of a card/container in the center of page where all the information is displayed. Beneath this container is a button that allows users to screenshot their report and possible share it with other users or members of their challenge group.
 
 **Linked Connections**
 
-* lorem ipsum
+* Hamburger Menu
+  * The hamburger menu (drawer) is the primary way of getting to this page. Users need only press the section labeled _Reports_ and they will be taken to the Carbon Report Page.
+* Drive button Page
+  * When the user's Drive is over and their time is revealed to them, they should be prompted to view their report. 
 
 
 **Figma Prototype**
