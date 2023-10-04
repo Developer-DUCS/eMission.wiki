@@ -6,12 +6,6 @@
 * "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
 
 
-**Layout Description**
-* The home page consists of 4 primary sections. First is the Header, which holds the Hamburger Menu for page navigation. Next is the Profile Section. This will contain a profile picture, as well as rank status. The profile picture will function as a button to the profile / setting page, and the rank will lead to the leaderboard or challenge page. Then we have the progress section. this will contain a graphic with a visual showing current progress to the next rank. This section will also have a small round button that will open the option to select the form of emission input (manual or GPS, future options of electric, flight and package tracking. Finally, we have the bottom Navigation Bar. This has 3 buttons that lead to the Settings Page, the Home Page, and the Leaderboards Page.
-
-**Linked Connections**
-* The Home Page will have the profile button to lead to a profile area, and the rank will lead to either the leaderboards or challenges page. The small round widget will link to the drive input page (or pages for additional inputs pending addition.
-
 
 
 ## Drive Button Page
