@@ -56,7 +56,8 @@
 **Figma Prototype**
 |_Carbon Report Page_| 
 |:------------------:|
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/06bfb68a-d07f-4216-a862-44c99ee30e64" alt="carbon_report_page" width="200" height="400"/>|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/fdc9181f-4872-4789-a164-119650b6393d" alt="carbon_report_page" width="200" height="400"/>|
+
 
 
 
