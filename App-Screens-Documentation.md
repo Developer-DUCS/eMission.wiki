@@ -1,11 +1,12 @@
 ## Splash Screen & Login
 **Layout Description**
-* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+* The Splashscreen will act as our application's loading page the is displayed when their is a delay when routing pages. This page won't have any direct links to other pages as it serves as a buffer. 
+* The Login page consists of a form where user's will input their username and password information to gain access to the application. This page will be displayed for first time user's of the app and the input values must be verified before they are given access. 
 
 **Linked Connections**
-* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+* At the bottom of the login page, there is a submit button that will take the user to the application's home page. The only way to get back to the login page is by clicking _Logout_ in the Hamburger Menu. 
 
-**Application Prototype**
+**Figma Prototype**
 |_Login Screen_| _Splashscreen_ |
 |:------------------:|:------------------------:|
 |<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/02eaccec-7681-45c0-b649-28c6c3f34cd9" alt="past_challenges_page" width="200" height="400"/>|
@@ -13,10 +14,19 @@
 
 ## Home Page
 **Layout Description**
-* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+* The Home Page is the first page the user sees when they successfully login to the application. It is responsible for showcasing the primary features of the app, including the progress bar, the user's status/profile information and the drive button (FAB) in the bottom corner of the page. The afforementioned progress bar will be in the shape of a tree that is filled relative to the user's progress. This adds a fun aspect to the app and gives user's an easy visual representation of how well they are doing. Some badges and accomplishments will also be present on this page under the user's profile information. 
+
 
 **Linked Connections**
-* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+* The profile information will be a clickable card that takes the user to their profile. 
+* The Drive Button will take the user to the Drive page where they can track drives. 
+* Navigation back to the home page is done using the Bottom Navigation Bar.
+
+**Figma Prototype**
+
+| _Home Page_|
+|:----:|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|
 
 
 ## Drive Button Page
@@ -25,6 +35,12 @@
 
 **Linked Connections**
 * There is bottom app bar that leads to home, leaderboards, and settings, as well as a header with a hamburger menu that links to other pages stored in the menu.
+
+
+**Figma Prototype** 
+|_Drive Button Page_|
+|:---:|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|
 
 
 ## Challenges Page
@@ -42,7 +58,7 @@
 * Drive Button FAB
   * takes the user to the _Drive Button Page_ where the user can start a drive. 
 
-**Application Prototype**
+**Figma Prototype**
 |_Current Challenges Page_| _Past Challenges Page_ |
 |:------------------:|:------------------------:|
 |<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/02eaccec-7681-45c0-b649-28c6c3f34cd9" alt="past_challenges_page" width="200" height="400"/>|
@@ -51,13 +67,14 @@
 ## Settings Page
 **Layout Description**
 
-* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+* The settings page will list the user's extra options that are typically relegated to the settings. This can range from a profile button to an about page. Many of these buttons will direct the user to additional pages. 
 
 **Linked Connections**
-* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+* Getting to and from the Settings page can be done using the bottom naviagation bar. 
+* Each individual subpage can be exited by pressing the back button at the top left of the top navigation bar. 
 
 
-**Application Prototype**
+**Figma Prototype**
 |_Settings Page_|_About Page_|
 |:------------------:| :----: | 
 |<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/fdc9181f-4872-4789-a164-119650b6393d" alt="carbon_report_page" width="200" height="400"/>|
@@ -78,7 +95,7 @@
   * When the user's Drive is over and their time is revealed to them, they should be prompted to view their report. 
 
 
-**Application Prototype**
+**Figma Prototype**
 |_Carbon Report Page_| 
 |:------------------:|
 |<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/fdc9181f-4872-4789-a164-119650b6393d" alt="carbon_report_page" width="200" height="400"/>|
@@ -88,10 +105,15 @@
 
 ## Leaderboard Page
 **Layout Description**
-* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+* The gamification of the CO2 footprint process comes primarily through the Leaderboard Page. Each of the challenges that a user can complete has a certain number of points that are given to the user. The leaderboard is responsible for displaying the user's with the highest point values and spotlighting especially accomplished users. 
 
 **Linked Connections**
-* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+* Getting to and from the Leaderboard page can be done using the bottom navigation bar. 
+
+**Figma Prototype**
+|_Leaderboard Page_|
+|:---:|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|
 
 
 ## Manual Drive Input Page
