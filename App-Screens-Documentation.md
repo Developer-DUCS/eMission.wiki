@@ -118,7 +118,14 @@
 
 ## Manual Drive Input Page
 **Layout Description**
-* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+* The Manual Drive Input Page is for user's who don't want to user the drive button page to automatically track their drive times and locations. This page allows user's to manually input car information(make, model, mileage) before and after a drive to get their carbon emission calculation.
+
 
 **Linked Connections**
-* "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+* The Hamburger Menu in the top corner of the top navigation bar can be used to access this page. 
+* Also there should be a way to get this page through the Drive Button Page. 
+* To exit page, the bottom navigation bar, hamburger menu and the back button can be used. 
+
+|_Manual Drive Input Page_|
+|:------:|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|
