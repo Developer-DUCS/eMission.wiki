@@ -9,7 +9,7 @@
 **Figma Prototype**
 |_Login Screen_| _Splashscreen_ |
 |:------------------:|:------------------------:|
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/7ec56edc-f279-4679-b949-24d7e25500e2" alt="current_challenges_page" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/0f0ce42a-6d49-4eee-b011-a4695e913999" alt="past_challenges_page" width="200" height="400"/>|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/7ec56edc-f279-4679-b949-24d7e25500e2" alt="login_screen" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/0f0ce42a-6d49-4eee-b011-a4695e913999" alt="splashscreen" width="200" height="400"/>|
 
 
 
@@ -28,7 +28,7 @@
 
 | _Home Page_|
 |:----:|
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/553fa6be-82b3-4e8f-955f-42d11c69dd6a" alt="home_page" width="200" height="400"/>|
 
 
 ## Drive Button Page
@@ -40,10 +40,11 @@
 
 
 **Figma Prototype** 
-|_Drive Button Page_|
-|:---:|
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|
+|_Drive Button Page_| _Drive Button Page (Pressed)_|_Drive Button (Stopped)_|
+|:---:|:----:|:----:|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/ce086932-1ee0-457d-9c72-a26a3ecfe6b9" alt="drive_button" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/fbe76413-7ffb-4e6c-8015-e74f0284f8cb" alt="drive_button_pressed" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/069caebe-973a-479c-8db8-3dfb5ffcd34a" alt="drive_button_stopped" width="200" height="400"/> |
 
+![drive_button_stopped]()
 
 ## Challenges Page
 **Layout Description**
@@ -77,10 +78,11 @@
 
 
 **Figma Prototype**
-|_Settings Page_|_About Page_|
-|:------------------:| :----: | 
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/fdc9181f-4872-4789-a164-119650b6393d" alt="carbon_report_page" width="200" height="400"/>|
+|_Settings Page_|
+|:------------------:|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/0b595f69-ee69-4670-9eb2-93ba8c1ca143" alt="settings_page" width="200" height="400"/>|
 
+![settings_page]()
 
 
 ## Carbon Report Page
