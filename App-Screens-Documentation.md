@@ -9,7 +9,9 @@
 **Figma Prototype**
 |_Login Screen_| _Splashscreen_ |
 |:------------------:|:------------------------:|
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/02eaccec-7681-45c0-b649-28c6c3f34cd9" alt="past_challenges_page" width="200" height="400"/>|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/7ec56edc-f279-4679-b949-24d7e25500e2" alt="current_challenges_page" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/0f0ce42a-6d49-4eee-b011-a4695e913999" alt="past_challenges_page" width="200" height="400"/>|
+
+
 
 
 ## Home Page
