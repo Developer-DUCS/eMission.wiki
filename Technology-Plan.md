@@ -20,7 +20,7 @@
 | JQuery Mobile | Moderate |
 | **_Web Server Scripting_** |  | 
 | NodeJS |  Moderate |
-| SQL | Moderate |
+| MySQL | Moderate |
 | MongoDB | Moderate |
 
 ---
