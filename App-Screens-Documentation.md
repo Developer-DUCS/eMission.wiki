@@ -44,7 +44,7 @@
 |:---:|:----:|:----:|
 |<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/ce086932-1ee0-457d-9c72-a26a3ecfe6b9" alt="drive_button" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/fbe76413-7ffb-4e6c-8015-e74f0284f8cb" alt="drive_button_pressed" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/069caebe-973a-479c-8db8-3dfb5ffcd34a" alt="drive_button_stopped" width="200" height="400"/> |
 
-![drive_button_stopped]()
+
 
 ## Challenges Page
 **Layout Description**
@@ -82,7 +82,7 @@
 |:------------------:|
 |<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/0b595f69-ee69-4670-9eb2-93ba8c1ca143" alt="settings_page" width="200" height="400"/>|
 
-![settings_page]()
+
 
 
 ## Carbon Report Page
@@ -117,7 +117,8 @@
 **Figma Prototype**
 |_Leaderboard Page_|
 |:---:|
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/4c634acf-5118-49d1-8faf-26b8ed5c533f" alt="leaderboard_page" width="200" height="400"/>|
+
 
 
 ## Manual Drive Input Page
@@ -132,4 +133,4 @@
 
 |_Manual Drive Input Page_|
 |:------:|
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/790728c0-7009-4f54-a576-1516ffdadc64" alt="current_challenges_page" width="200" height="400"/>|
