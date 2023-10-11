@@ -78,10 +78,13 @@
 
 
 **Figma Prototype**
-|_Settings Page_|
-|:------------------:|
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/0b595f69-ee69-4670-9eb2-93ba8c1ca143" alt="settings_page" width="200" height="400"/>|
+|_Settings Page_|_Profile Page_|_Preferences_|
+|:------------------:|:------------------:|:------------------:|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/0b595f69-ee69-4670-9eb2-93ba8c1ca143" alt="settings_page" width="200" height="400"/>| <img src="https://github.com/Developer-DUCS/eMission/assets/78006078/a6b79e83-0743-4250-b158-5a7b52d11a05" alt="profile_page" width="200" height="400"/>| <img src="https://github.com/Developer-DUCS/eMission/assets/78006078/621826cf-a669-4174-8e10-f4b2ed236667" alt="preferences" width="200" height="400"/>|
 
+|_Privacy_|_Support_|_About_|
+|:------------------:|:------------------:|:------------------:|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/d40d13f2-81e7-474e-bc98-fd28c6ba8aac" alt="privacy" width="200" height="400"/>| <img src="https://github.com/Developer-DUCS/eMission/assets/78006078/eeebf3a6-db60-4d72-9f25-9907682689cc" alt="support" width="200" height="400"/>| <img src="https://github.com/Developer-DUCS/eMission/assets/78006078/7931264f-bd7c-437a-a14a-94120652d7f8" alt="about" width="200" height="400"/>|
 
 
 
