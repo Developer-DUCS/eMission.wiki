@@ -19,9 +19,11 @@
 **Linked Connections**
 * After entering valid information, the submit button at the bottom will take the user to the home page. 
 **Figma Prototype**
-|_Login Screen_|
+
+|_Create Account Screen_|
 |:------------------:|
-|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/aac3531d-fa71-47c2-a38e-8882449e2cf4" alt="create-account" width="200" height="400"/>|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/5468f636-8b64-4863-abc2-512b3762e576" alt="create-account" width="200" height="400"/>|
+
 
 
 ## Home Page
