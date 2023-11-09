@@ -11,7 +11,17 @@
 |:------------------:|:------------------------:|
 |<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/7ec56edc-f279-4679-b949-24d7e25500e2" alt="login_screen" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/0f0ce42a-6d49-4eee-b011-a4695e913999" alt="splashscreen" width="200" height="400"/>|
 
+## Create Account Page
+**Layout Description**
+* The Create Account Page is the first page new users will see. Here they can create their new application account, entering an email, username,  password, and display name. After a user has completed this process, they will not see this page again after logging out. Instead they will be sent to the login page. 
+ 
 
+**Linked Connections**
+* After entering valid information, the submit button at the bottom will take the user to the home page. 
+**Figma Prototype**
+|_Login Screen_|
+|:------------------:|
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/aac3531d-fa71-47c2-a38e-8882449e2cf4" alt="create-account" width="200" height="400"/>|
 
 
 ## Home Page
