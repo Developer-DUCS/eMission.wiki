@@ -149,3 +149,6 @@
 |_Manual Drive Input Page_|
 |:------:|
 |<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/790728c0-7009-4f54-a576-1516ffdadc64" alt="current_challenges_page" width="200" height="400"/>|
+
+
+## Vehicle Management Page
