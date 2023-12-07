@@ -8,7 +8,7 @@
 | Challenge Admin | An admin that can create and manage challenges and groups. |
 
 ## User Stories
-<details><summary>User Stories 1</summary> 
+<details><summary>Use Case 1</summary> 
 
 ### 1. As an eMission User, I want to explore my carbon footprint, so I can better understand my environmental impact. <br>
 
@@ -27,7 +27,7 @@
 </details>
 
 
-<details><summary>User Stories 2</summary> 
+<details><summary>Use Case 2</summary> 
 
 ### 2. As an eMission User, I want to be able to participate in challenges, so I gain a reward.<br>
 
@@ -40,7 +40,7 @@
 </details>
 
 
-<details><summary>User Stories 3</summary> 
+<details><summary>Use Case 3</summary> 
 
 ### 3. As an eMission User, I would like to join a challenge group, so that I can be involved in a community of eco-friendly individuals.<br>
 
@@ -53,7 +53,7 @@
 </details>
 
 
-<details><summary>User Stories 4</summary> 
+<details><summary>Use Case 4</summary> 
 
 ### 4. As a challenge admin, I want to be able to manage members of a group, so that I can add and remove people if necessary. <br>
 
