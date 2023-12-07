@@ -152,3 +152,13 @@
 
 
 ## Vehicle Management Page
+**Layout Description**
+* something
+
+
+**Linked Connections**
+* something else
+
+|_Vehicle Management Page_|
+|:------:|
+||
