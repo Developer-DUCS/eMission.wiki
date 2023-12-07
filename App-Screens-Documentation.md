@@ -161,4 +161,4 @@
 
 |_Vehicle Management Page_|
 |:------:|
-||
+|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/ad0db943-33a2-47d4-a408-d1d1a57d1163" alt="vehicle_page" width="200" height="400"/>|
