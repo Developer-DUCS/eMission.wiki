@@ -8,21 +8,20 @@
 | Challenge Admin | An admin that can create and manage challenges and groups. |
 
 ## User Stories
+
 <details><summary>Use Case 1</summary> 
 
-### 1. As an eMission User, I want to explore my carbon footprint, so I can better understand my environmental impact. <br>
+#### 1. As an eMission User, I want to explore my carbon footprint, so I can better understand my environmental impact. <br>
+   * As an eMission User, I want to log into my account, so that I can access the app. <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1a. As an eMission User, I want to log into my account, so that I can access the app. <br>
+   * As an eMission User, I want to input my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive. <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1b. As an eMission User, I want to input my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive. <br>
+   * As an eMission User, I want to click the button to track my drive, so that I can gain a more accurate carbon emission calculation after my drive. <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1c. As an eMission User, I want to click the button to track my drive, so that I can gain a more accurate carbon emission calculation after my drive. <br>
+      * As an eMission User, I want to make sure my data stored securely via encryption, so that hackers don't have access to my past GPS data.<br>
+   * As an eMission User, I want to receive an accurate carbon emission footprint calculation, so that I know how much carbon my unique driving habits are creating.<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1c.1 .As an eMission User, I want to make sure my data stored securely via encryption, so that hackers don't have access to my past GPS data.<br>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1d. As an eMission User, I want to receive an accurate carbon emission footprint calculation, so that I know how much carbon my unique driving habits are creating.<br>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1e. As an eMission User, I want to get tips for improvement, so that I can improve my rankings. <br>
+   * As an eMission User, I want to get tips for improvement, so that I can improve my rankings. <br>
 
 </details>
 
