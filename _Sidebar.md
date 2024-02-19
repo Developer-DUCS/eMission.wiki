@@ -1,3 +1,5 @@
+### Table of Contents
+
 * [Home](https://github.com/Developer-DUCS/eMission/wiki)
 * [App Screens](https://github.com/Developer-DUCS/eMission/wiki/App-Screens-Documentation)
 * [Architecture](https://github.com/Developer-DUCS/eMission/wiki/Architecture)
