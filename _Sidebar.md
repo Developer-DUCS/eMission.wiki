@@ -8,6 +8,7 @@
 * [Potential Risks](https://github.com/Developer-DUCS/eMission/wiki/Potential-Risks)
 * [Legal Notes](https://github.com/Developer-DUCS/eMission/wiki/Product-Legal-Notes)
 * [Project Goals](https://github.com/Developer-DUCS/eMission/wiki/Project-Goals)
+* [Project Workflow](https://github.com/Developer-DUCS/eMission/wiki/Project-Workflow)
 * [Team Charter](https://github.com/Developer-DUCS/eMission/wiki/Team-Charter)
 * [Technology Plan](https://github.com/Developer-DUCS/eMission/wiki/Technology-Plan)
 * [Testing](https://github.com/Developer-DUCS/eMission/wiki/Testing)
