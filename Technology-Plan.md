@@ -1,4 +1,4 @@
-## Tech Experience
+## Team Experience
 
 | Technology | Experience Rating | 
 |:-----------|:--------:|
