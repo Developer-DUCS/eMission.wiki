@@ -3,7 +3,7 @@
 * [Home](https://github.com/Developer-DUCS/eMission/wiki)
 * [App Screens](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens)
 * [Architecture](https://github.com/Developer-DUCS/eMission/wiki/Architecture)
-* [Effort Estimate](https://github.com/Developer-DUCS/eMission/wiki/Effort-Estimate)
+* [Effort Estimation](https://github.com/Developer-DUCS/eMission/wiki/Effort-Estimation)
 * [Potential Risks](https://github.com/Developer-DUCS/eMission/wiki/Potential-Risks)
 * [Legal Notes](https://github.com/Developer-DUCS/eMission/wiki/Product-Legal-Notes)
 * [Project Workflow](https://github.com/Developer-DUCS/eMission/wiki/Project-Workflow)
