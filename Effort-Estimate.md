@@ -1,5 +1,4 @@
-## Effort Estimate
-### Nominal Effort Calculation
+## Nominal Effort Calculation
 
 | *Screens/Reports* | *Complexity* | *Object Points*| *Notes* |
 | :------------- |:-------------|:-------------|:-----|
@@ -24,7 +23,7 @@
 | **Total Object Points**     | | 53 | Total Object Points for the Project. |
 
 
-### Effort Estimate
+## Effort Estimate
 
 Assumptions
 * Productivity (PROD)
