@@ -1,5 +1,3 @@
-# eCoder's Team Charter 
-
 ## Team Setup 
 
 ### Values  
