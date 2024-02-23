@@ -1,5 +1,3 @@
-# User Information
-
 ## User Descriptions
 
 | User | Description |
