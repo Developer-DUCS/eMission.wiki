@@ -1,7 +1,4 @@
-### Technology Plan
-
----
-
+## Tech Experience
 
 | Technology | Experience Rating | 
 |:-----------|:--------:|
