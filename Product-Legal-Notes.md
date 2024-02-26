@@ -10,7 +10,7 @@ Welcome to our carbon footprint tracking app! By using this app, you agree to ab
 You must be at least 13 years old to use EMISSION. Bu using our servicecs, you affirm that you are at least 13 years of age of have obtained parental/guardian consent to use our application. 
 
 
-**Users of Services** 
+**Use of Services** 
 
 Emission provides emission tracking and environmental awareness services. You agree to use our services only for lawful purposes and in compliance with all applicable laws and regulations. 
 
