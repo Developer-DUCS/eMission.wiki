@@ -1,3 +1,15 @@
+#Table of Contents
+* [Splash Screen & Login Pages](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#splash-screen--login)
+* [Create Account Page](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#create-account-page)
+* [Home Page](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#home-page)
+* [Drive Button Page](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#drive-button-page)
+* [Challenges Page](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#challenges-page)
+* [Settings Pages & Subpages](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#settings-pages)
+* [Carbon Report Pages](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#carbon-report-page)
+* [Leaderboard Page](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#leaderboard-page)
+* [Manual Drive Input Page](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#manual-drive-input-page)
+* [Vehicle Management Page](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#vehicle-management-page)
+
 ## Splash Screen & Login
 **Layout Description**
 * The Splashscreen will act as our application's loading page the is displayed when their is a delay when routing pages. This page won't have any direct links to other pages as it serves as a buffer. 
@@ -79,7 +91,7 @@
 |<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/2659f04c-e2bc-4bee-a339-67a9b8589693" alt="current_challenges_page" width="200" height="400"/>|<img src="https://github.com/Developer-DUCS/eMission/assets/78006078/02eaccec-7681-45c0-b649-28c6c3f34cd9" alt="past_challenges_page" width="200" height="400"/>|
 
 
-## Settings Page
+## Settings Pages
 **Layout Description**
 
 * The settings page will list the user's extra options that are typically relegated to the settings. This can range from a profile button to an about page. Many of these buttons will direct the user to additional pages. 
