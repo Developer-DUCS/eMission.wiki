@@ -153,11 +153,11 @@
 
 ## Vehicle Management Page
 **Layout Description**
-* something
+* The Vehicle Page allows user's to submit a profile for their vehicle. This profile is remembered by the application for the user's convenience. This way, the user can begin a drive without having to enter the make and model of their car each time. Instead they can select a preinstalled vehicle profile, and all drives will use that profile to calculate the carbon emission. The primary widget for this app will be a text form where the user can enter the make, model and year of their car
 
 
 **Linked Connections**
-* something else
+* To get to Vehicle page, user's must use the hamburger menu in the top right of the app and select the button that's labeled _Vehicles_. When a vehicle is submitted, their are taken to a page that houses all of their vehicle profiles. 
 
 |_Vehicle Management Page_|
 |:------:|
