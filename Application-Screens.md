@@ -1,4 +1,5 @@
-#Table of Contents
+# Table of Contents
+
 * [Splash Screen & Login Pages](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#splash-screen--login)
 * [Create Account Page](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#create-account-page)
 * [Home Page](https://github.com/Developer-DUCS/eMission/wiki/Application-Screens#home-page)
