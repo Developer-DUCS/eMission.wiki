@@ -9,5 +9,4 @@
 * [Project Workflow](https://github.com/Developer-DUCS/eMission/wiki/Project-Workflow)
 * [Team Charter](https://github.com/Developer-DUCS/eMission/wiki/ECODER's-Team-Charter)
 * [Technology Plan](https://github.com/Developer-DUCS/eMission/wiki/Technology-Plan)
-* [Testing](https://github.com/Developer-DUCS/eMission/wiki/Testing)
 * [User Information](https://github.com/Developer-DUCS/eMission/wiki/User-Information)
