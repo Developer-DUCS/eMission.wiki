@@ -15,4 +15,6 @@
 12. [**Acceptance Testing**](https://github.com/Developer-DUCS/eMission/blob/main/Sprints/Sprint_13.md)
 13. [**Production Release**]()
 
-**_Note_** :Iteration & Development covers both sprints 6 and 7 
+
+---
+**_Note_**: Iteration & Development covers both sprints 6 and 7 
